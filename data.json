@@ -1,0 +1,15 @@
+{
+  "name": "o",
+  "location": "alex",
+  "departments": [
+    {
+      "dept_name": "Clinical",
+      "patients": [
+        {"name": "ahmed", "age": 17, "gender": "male", "medical_record": "ill"}
+      ],
+      "staff": [
+        {"name": "abdullah", "age": 25, "gender": "male", "position": "doctor"}
+      ]
+    }
+  ]
+}
